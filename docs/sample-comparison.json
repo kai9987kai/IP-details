@@ -1,0 +1,185 @@
+{
+  "before": {
+    "query": "203.0.113.42",
+    "type": "IPv4",
+    "scope": "Documentation",
+    "block": "203.0.113.0/24",
+    "expanded": "203.0.113.42",
+    "reverse": "42.113.0.203.in-addr.arpa",
+    "status": "success",
+    "source": "Sample",
+    "target": "sample.example",
+    "fetchedAt": null,
+    "country": "Portugal",
+    "countryCode": "PT",
+    "continent": "Europe",
+    "regionName": "Lisbon",
+    "region": "11",
+    "city": "Lisbon",
+    "zip": "1100",
+    "lat": 38.7223,
+    "lon": -9.1393,
+    "timezone": "Europe/Lisbon",
+    "isp": "Example Networks",
+    "org": "Example Studio",
+    "as": "AS64496",
+    "addresses": [
+      "203.0.113.42"
+    ]
+  },
+  "after": {
+    "query": "203.0.113.42",
+    "type": "IPv4",
+    "scope": "Documentation",
+    "block": "203.0.113.0/24",
+    "expanded": "203.0.113.42",
+    "reverse": "42.113.0.203.in-addr.arpa",
+    "status": "success",
+    "source": "Sample",
+    "target": "sample.example",
+    "fetchedAt": null,
+    "country": "Japan",
+    "countryCode": "JP",
+    "continent": "Asia",
+    "regionName": "Tokyo",
+    "region": "13",
+    "city": "Tokyo",
+    "zip": "100-0001",
+    "lat": 35.68,
+    "lon": 139.76,
+    "timezone": "Asia/Tokyo",
+    "isp": "Example Pacific",
+    "org": "Example Studio",
+    "as": "AS64497",
+    "addresses": [
+      "203.0.113.42"
+    ]
+  },
+  "fields": [
+    {
+      "field": "Input",
+      "before": "sample.example",
+      "after": "sample.example",
+      "changed": false
+    },
+    {
+      "field": "IP address",
+      "before": "203.0.113.42",
+      "after": "203.0.113.42",
+      "changed": false
+    },
+    {
+      "field": "IP version",
+      "before": "IPv4",
+      "after": "IPv4",
+      "changed": false
+    },
+    {
+      "field": "Address scope",
+      "before": "Documentation",
+      "after": "Documentation",
+      "changed": false
+    },
+    {
+      "field": "Special range",
+      "before": "203.0.113.0/24",
+      "after": "203.0.113.0/24",
+      "changed": false
+    },
+    {
+      "field": "Resolved addresses",
+      "before": [
+        "203.0.113.42"
+      ],
+      "after": [
+        "203.0.113.42"
+      ],
+      "changed": false
+    },
+    {
+      "field": "ISP",
+      "before": "Example Networks",
+      "after": "Example Pacific",
+      "changed": true
+    },
+    {
+      "field": "Organization",
+      "before": "Example Studio",
+      "after": "Example Studio",
+      "changed": false
+    },
+    {
+      "field": "Autonomous system",
+      "before": "AS64496",
+      "after": "AS64497",
+      "changed": true
+    },
+    {
+      "field": "Continent",
+      "before": "Europe",
+      "after": "Asia",
+      "changed": true
+    },
+    {
+      "field": "Country",
+      "before": "Portugal",
+      "after": "Japan",
+      "changed": true
+    },
+    {
+      "field": "Country code",
+      "before": "PT",
+      "after": "JP",
+      "changed": true
+    },
+    {
+      "field": "Region",
+      "before": "Lisbon",
+      "after": "Tokyo",
+      "changed": true
+    },
+    {
+      "field": "Region code",
+      "before": "11",
+      "after": "13",
+      "changed": true
+    },
+    {
+      "field": "City",
+      "before": "Lisbon",
+      "after": "Tokyo",
+      "changed": true
+    },
+    {
+      "field": "Postal code",
+      "before": "1100",
+      "after": "100-0001",
+      "changed": true
+    },
+    {
+      "field": "Time zone",
+      "before": "Europe/Lisbon",
+      "after": "Asia/Tokyo",
+      "changed": true
+    },
+    {
+      "field": "Latitude",
+      "before": 38.7223,
+      "after": 35.68,
+      "changed": true
+    },
+    {
+      "field": "Longitude",
+      "before": -9.1393,
+      "after": 139.76,
+      "changed": true
+    },
+    {
+      "field": "Source",
+      "before": "Sample",
+      "after": "Sample",
+      "changed": false
+    }
+  ],
+  "approximateDistanceKm": 11146.3
+}

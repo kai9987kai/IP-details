@@ -102,3 +102,19 @@ venv.bak/
 
 # mypy
 .mypy_cache/
+
+# Local preferences, legacy lists, exports and tool caches
+/.ruff_cache/
+/data/
+/history.txt
+/favorites.txt
+/last_export.json
+/ip_data_export.json
+/ip-details*.json
+/ip-details*.csv
+/ip-details*.html
+/comparison.json
+/comparison.csv
+/ping-checks.csv
+*.sqlite3
+*.sqlite3-*
